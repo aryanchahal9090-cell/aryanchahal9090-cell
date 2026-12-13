@@ -1,4 +1,4 @@
-# Aryanchahal9090
+# aryanchahal9090
 # Hi, I’m Aryan Chahal 👋
 
 ## What I’m learning
